@@ -8,7 +8,7 @@
   ]
 }
 ```
-
+or
 ```json
 {
   "sbl_institution_types":
